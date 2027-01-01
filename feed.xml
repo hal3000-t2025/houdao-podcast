@@ -2050,5 +2050,30 @@
       <guid isPermaLink="false">houdao-storytelling-s3-39</guid>
       <pubDate>Fri, 01 Jan 2027 00:53:00 +0800</pubDate>
     </item>
+    <item>
+      <title>第83期 | 当你查询天气预报时，你调用了哪些神力？从占卜到超算的380年</title>
+      <itunes:title>当你查询天气预报时，你调用了哪些神力？从占卜到超算的380年</itunes:title>
+      <itunes:episode>83</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>猴导</itunes:author>
+      <itunes:summary>【本期看点】
+从2027年清晨划开手机半秒查天气的日常切入，回溯古人靠天吃饭、殷墟甲骨占雨与钦天监授时的历史；再沿时间轴拆解380余年气象预报史（1643托里拆利水银气压计、1854勒威耶电报追风暴、1861菲茨罗伊创造weather forecast、1904皮耶克尼斯初值方程与1922理查森64,000人预报工厂、1950 ENIAC数值预报、1961洛伦茨蝴蝶效应与集合预报、1960 TIROS-1与高低轨卫星星座及AI大模型）；最后慢动作复盘半秒钟背后的全球观测网、超算集群与百亿美元级基建。
+【核心时间轴】
+00:00 一、 开篇：半秒钟的日常与古人的天命
+02:15 二、 第一章：量出空气重量与电报追风暴
+04:53 三、 第二章：把大气写成方程与六万四千人手算
+06:45 四、 第三章：ENIAC首算与蝴蝶效应的两周上限
+08:45 五、 第四章：冲上太空的高低轨卫星与AI大模型
+10:27 六、 尾声：放慢一万倍的半秒钟与免费的行星级神力
+【关键词/话题】
+#天气预报 #气象卫星 #超级计算机 #硬核科普</itunes:summary>
+      <itunes:duration>14:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://raw.githubusercontent.com/hal3000-t2025/houdao-podcast/main/cover.jpg"/>
+      <description>【本期看点】&lt;br/&gt;从2027年清晨划开手机半秒查天气的日常切入，回溯古人靠天吃饭、殷墟甲骨占雨与钦天监授时的历史；再沿时间轴拆解380余年气象预报史（1643托里拆利水银气压计、1854勒威耶电报追风暴、1861菲茨罗伊创造weather forecast、1904皮耶克尼斯初值方程与1922理查森64,000人预报工厂、1950 ENIAC数值预报、1961洛伦茨蝴蝶效应与集合预报、1960 TIROS-1与高低轨卫星星座及AI大模型）；最后慢动作复盘半秒钟背后的全球观测网、超算集群与百亿美元级基建。&lt;br/&gt;&lt;br/&gt;【核心时间轴】&lt;br/&gt;00:00 一、 开篇：半秒钟的日常与古人的天命&lt;br/&gt;02:15 二、 第一章：量出空气重量与电报追风暴&lt;br/&gt;04:53 三、 第二章：把大气写成方程与六万四千人手算&lt;br/&gt;06:45 四、 第三章：ENIAC首算与蝴蝶效应的两周上限&lt;br/&gt;08:45 五、 第四章：冲上太空的高低轨卫星与AI大模型&lt;br/&gt;10:27 六、 尾声：放慢一万倍的半秒钟与免费的行星级神力&lt;br/&gt;&lt;br/&gt;【关键词/话题】&lt;br/&gt;#天气预报 #气象卫星 #超级计算机 #硬核科普</description>
+      <enclosure url="https://raw.githubusercontent.com/hal3000-t2025/houdao-podcast/main/audio/houdao_ep83.mp3" length="20991891" type="audio/mpeg"/>
+      <guid isPermaLink="false">houdao-storytelling-sn-23</guid>
+      <pubDate>Sat, 02 Jan 2027 01:19:00 +0800</pubDate>
+    </item>
   </channel>
 </rss>
